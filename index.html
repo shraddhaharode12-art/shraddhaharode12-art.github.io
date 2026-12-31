@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shraddha Harode, Python developer</title>
+<meta name="claude:search" content="Portfolio of Shraddha Harode, a student software developer working with Python, Django, Flask and AI. Visitors can pick a skill to highlight matching projects and open GitHub, LinkedIn or email links.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#1a0b2e;--card:#2b1646;--ink:#fdf4ff;--mut:#cbb5dd;--acc:#5eead4;--sun:#ff8fab;--line:#4d2d70;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif}
+main{max-width:860px;margin:auto;padding:24px 20px 64px}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.1;margin:0 0 12px}
+h1{font-size:clamp(3rem,12vw,6rem);font-weight:800}
+h2{font-size:2rem;margin-top:64px}
+a{color:var(--acc);font-weight:600}
+p{max-width:62ch}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn,button{font:600 1rem Figtree,system-ui,sans-serif;padding:9px 18px;border-radius:99px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;text-decoration:none}
+.btn.main,button[aria-pressed="true"]{background:var(--sun);border-color:var(--sun);color:#17194a}
+.project{border-top:2px solid var(--line);padding:20px 12px;transition:opacity .2s,background .2s}
+.project.dim{opacity:.35}.project.hit{background:var(--card)}
+.project small{color:var(--mut)}
+body{background:radial-gradient(circle at 90% 0,#6d28d966,transparent 40rem),radial-gradient(circle at 0 45%,#db277744,transparent 35rem),var(--bg)}
+h2{color:var(--acc)}
+.grid div,.project{transition:transform .2s,opacity .2s,background .2s}
+.grid div:hover,.project:hover{transform:translateY(-4px)}
+header{position:relative}
+.lead{font:500 1.6rem/1.4 'Bricolage Grotesque',system-ui,sans-serif}
+h1{background:linear-gradient(90deg,#ff8fab,#c4a1ff,#5eead4);-webkit-background-clip:text;background-clip:text;color:transparent}
+.code{background:#0f0520;color:#5eead4;box-shadow:0 0 40px #8b5cf655;border-left:8px solid var(--sun);border-radius:14px;padding:20px;min-height:9.5em;overflow-x:auto;font-size:.95rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.grid div{background:var(--card);border-top:5px solid var(--acc);border-radius:12px;padding:18px}
+summary{cursor:pointer;font-weight:600;margin:8px 0}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Shraddha Harode</h1>
+<p class="lead">I’m a student software developer who turns everyday problems into working Python apps.</p>
+<p>I build with Django and Flask, and connect AI models where they make a product more useful. My projects range from a code reviewer that helps learners improve their Python to a model that suggests crops from soil and weather data. I like learning new tools by building with them.</p>
+<pre class="code" aria-label="Python snippet about Shraddha"><code id="type"></code></pre>
+</header>
+<div class="btns">
+<a class="btn main" href="#work">See my projects</a>
+<a class="btn" href="https://github.com/shraddhaharode12-art" target="_blank" rel="noopener">GitHub</a>
+<a class="btn" href="https://www.linkedin.com/in/shraddha-harode-901704399/" target="_blank" rel="noopener">LinkedIn</a>
+</div>
+<h2>What I can bring to your team</h2>
+<div class="grid">
+<div><h3>Build</h3><p>Web apps in Python, from the logic to a usable screen.</p></div>
+<div><h3>Add AI</h3><p>Use model APIs such as Gemini for practical features.</p></div>
+<div><h3>Learn</h3><p>Pick up new tools and apply them in real projects.</p></div>
+</div>
+<h2>Skills</h2>
+<p>Pick a skill to see where it fits in my projects.</p>
+<div class="btns" id="skills"></div>
+<p id="note" aria-live="polite"></p>
+<h2 id="work">Projects</h2>
+<article class="project" data-s="Python,AI integration,Gemini API,Streamlit,Git and GitHub">
+<h3>AI Code Reviewer</h3>
+<p>Paste Python code and get instant, beginner-friendly feedback: syntax checks, static analysis, complexity and an AI review powered by Google Gemini.</p>
+<small>Python, Streamlit, Gemini</small>
+<details><summary>How it works</summary><p>Code goes through a syntax check, then static analysis and complexity measurement, and then Gemini explains possible improvements.</p></details>
+<a href="https://github.com/shraddhaharode12-art/AI-Code-Reviewer" target="_blank" rel="noopener">View code</a>
+</article>
+<article class="project" data-s="Git and GitHub">
+<h3>Smart Village Planner</h3>
+<p>A project focused on better planning for villages using technology.</p>
+<a href="https://github.com/shraddhaharode12-art/Smart-Village-Planner" target="_blank" rel="noopener">View code</a>
+</article>
+<article class="project" data-s="Python,Flask,Machine learning,HTML and CSS,Git and GitHub">
+<h3>Crop Recommendation System</h3>
+<p>Suggests a suitable crop from soil nutrients (N, P, K, pH), temperature, humidity and rainfall, using a Random Forest model.</p>
+<small>Python, Flask, scikit-learn, pandas, NumPy</small>
+<details><summary>How it works</summary><p>You enter soil and climate values, the inputs are scaled, and a Random Forest model trained on a Kaggle dataset predicts the crop.</p></details>
+<a href="https://github.com/shraddhaharode12-art/crop-recommendation-system" target="_blank" rel="noopener">View code</a>
+</article>
+<h2>Contact</h2>
+<p>I’m open to internships, collaborations and learning opportunities.</p>
+<div class="btns"><a class="btn main" href="mailto:shraddhaharode12@gmail.com">Email me</a><button id="copy">Copy email</button></div>
+<p>shraddhaharode12@gmail.com</p>
+</main>
+<script>
+const src='shraddha = Developer(\n    role="Student software developer",\n    stack=["Python", "Django", "Flask"],\n    loves="Building with AI",\n)\nshraddha.ready_to_learn()  # True',el=document.getElementById('type');
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)el.textContent=src;
+else{let i=0;const t=setInterval(()=>{el.textContent=src.slice(0,++i);if(i>=src.length)clearInterval(t)},30)}
+const list=['Python','Django','Flask','AI integration','Gemini API','Machine learning','Streamlit','HTML and CSS','Git and GitHub'];
+const box=document.getElementById('skills'),cards=[...document.querySelectorAll('.project')];
+let on=null;
+list.forEach(s=>{const b=document.createElement('button');b.textContent=s;b.setAttribute('aria-pressed','false');
+b.onclick=()=>{on=on===s?null:s;let n=0;
+[...box.children].forEach(x=>x.setAttribute('aria-pressed',x.textContent===on));
+cards.forEach(c=>{const h=on&&c.dataset.s.split(',').includes(on);if(h)n++;c.classList.toggle('hit',!!h)});
+cards.forEach(c=>c.classList.toggle('dim',n>0&&!c.classList.contains('hit')));
+document.getElementById('note').textContent=!on?'':n?on+': used in '+n+(n>1?' projects below.':' project below.'):on+': part of my skill set.';};
+box.appendChild(b)});
+document.getElementById('copy').onclick=async e=>{try{await navigator.clipboard.writeText('shraddhaharode12@gmail.com');e.target.textContent='Copied'}catch(x){e.target.textContent='Copy the address below'}};
+</script>
+</body>
+</html>
